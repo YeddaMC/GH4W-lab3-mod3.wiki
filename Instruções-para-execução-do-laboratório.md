@@ -4,9 +4,6 @@
 # Laboratório – Módulo 3: Collaboration Features
 Finalizamos as aulas do Módulo 3 e agora é hora de colocar em prática!
 
-
-Obs: Realizar a atividade é crucial para consolidar os conhecimentos adquiridos durante a aula. Além disso, a conclusão das atividades é um pré-requisito essencial para participar da avaliação e concorrer à premiação do voucher GitHub Foundations.
-
 ## 1. Criando Repositório
 
 Requisitos:
